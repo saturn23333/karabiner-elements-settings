@@ -1,0 +1,358 @@
+{
+    "description": "Hyper => 光标选中",
+    "manipulators": [
+        {
+            "from": {
+                "key_code": "i",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "k",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "j",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "left_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "l",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "m",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "comma",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "n",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "up_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "period",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                },
+                {
+                    "key_code": "down_arrow",
+                    "modifiers": ["left_shift"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "u",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "left_arrow",
+                    "modifiers": ["left_shift", "left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "o",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["left_shift", "left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "h",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "left_arrow",
+                    "modifiers": ["left_shift", "left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "semicolon",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["left_shift", "left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "semicolon",
+                "modifiers": { "mandatory": ["left_command", "right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["left_shift", "left_command"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}

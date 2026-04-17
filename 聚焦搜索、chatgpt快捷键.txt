@@ -1,0 +1,70 @@
+{
+    "description": "聚焦搜索、chatgpt快捷键",
+    "manipulators": [
+        {
+            "from": {
+                "key_code": "a",
+                "modifiers": { "mandatory": ["right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "spacebar",
+                    "modifiers": ["left_option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "q",
+                "modifiers": { "mandatory": ["right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "spacebar",
+                    "modifiers": ["left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "c",
+                "modifiers": { "mandatory": ["right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "c",
+                    "modifiers": ["left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "v",
+                "modifiers": { "mandatory": ["right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "v",
+                    "modifiers": ["left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "from": {
+                "key_code": "f",
+                "modifiers": { "mandatory": ["right_command", "right_control", "right_option", "right_shift"] }
+            },
+            "to": [
+                {
+                    "key_code": "q",
+                    "modifiers": ["fn"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}
